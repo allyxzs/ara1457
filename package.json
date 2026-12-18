@@ -1,0 +1,15 @@
+{
+  "name": "ara1457-sunspot-diary",
+  "version": "1.0.0",
+  "description": "Sunspot Diary: local sunspot counts and solar-cycle diary — Wolf number R=10g+f, statistics, regression trend, qualitative cycle phase, solar-disc page. Trilingual EN/PT/ES, zero dependencies.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "demo": "node src/main.ts demo",
+    "grafico": "node src/main.ts grafico",
+    "serve": "node src/main.ts serve",
+    "test": "node --test tests/*.test.ts"
+  }
+}
