@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="360" viewBox="0 0 880 360" role="img" aria-label="Wolf number R over time">
+  <rect width="880" height="360" rx="18" fill="#0b0e05"/>
+  <text x="56" y="28" fill="#fef9c3" font-family="system-ui,sans-serif" font-size="18" font-weight="700">ARA 1457 · Sunspot Diary — Wolf number R = 10g + f</text>
+  <line x1="56" y1="316.0" x2="856" y2="316.0" stroke="#2a2f1a" stroke-width="1"/><text x="48" y="320.0" fill="#a8a29e" font-size="12" text-anchor="end">0</text>
+  <line x1="56" y1="248.0" x2="856" y2="248.0" stroke="#2a2f1a" stroke-width="1"/><text x="48" y="252.0" fill="#a8a29e" font-size="12" text-anchor="end">35</text>
+  <line x1="56" y1="180.0" x2="856" y2="180.0" stroke="#2a2f1a" stroke-width="1"/><text x="48" y="184.0" fill="#a8a29e" font-size="12" text-anchor="end">70</text>
+  <line x1="56" y1="112.0" x2="856" y2="112.0" stroke="#2a2f1a" stroke-width="1"/><text x="48" y="116.0" fill="#a8a29e" font-size="12" text-anchor="end">105</text>
+  <line x1="56" y1="44.0" x2="856" y2="44.0" stroke="#2a2f1a" stroke-width="1"/><text x="48" y="48.0" fill="#a8a29e" font-size="12" text-anchor="end">140</text>
+  <polygon points="56,316.0 56.0,290.7 96.0,316.0 136.0,316.0 176.0,292.7 216.0,263.5 256.0,259.7 296.0,236.3 336.0,230.5 376.0,207.2 416.0,178.1 456.0,181.9 496.0,152.8 536.0,147.0 576.0,119.8 616.0,123.7 656.0,94.5 696.0,86.7 736.0,121.7 776.0,125.6 816.0,150.9 856.0,154.7 856.0,316.0" fill="#facc15" opacity="0.14"/>
+  <polyline points="56.0,290.7 96.0,316.0 136.0,316.0 176.0,292.7 216.0,263.5 256.0,259.7 296.0,236.3 336.0,230.5 376.0,207.2 416.0,178.1 456.0,181.9 496.0,152.8 536.0,147.0 576.0,119.8 616.0,123.7 656.0,94.5 696.0,86.7 736.0,121.7 776.0,125.6 816.0,150.9 856.0,154.7" fill="none" stroke="#facc15" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="56" y1="192.9" x2="856" y2="192.9" stroke="#fef08a" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="856" y="186.9" fill="#fef08a" font-family="system-ui,sans-serif" font-size="12" text-anchor="end">mean R 63.38</text>
+  <circle cx="56.0" cy="290.7" r="3.5" fill="#facc15"><title>2026-11-27 R=13</title></circle>
+  <circle cx="96.0" cy="316.0" r="3.5" fill="#facc15"><title>2026-11-28 R=0</title></circle>
+  <circle cx="136.0" cy="316.0" r="3.5" fill="#facc15"><title>2026-11-29 R=0</title></circle>
+  <circle cx="176.0" cy="292.7" r="3.5" fill="#facc15"><title>2026-11-30 R=12</title></circle>
+  <circle cx="216.0" cy="263.5" r="3.5" fill="#facc15"><title>2026-12-01 R=27</title></circle>
+  <circle cx="256.0" cy="259.7" r="3.5" fill="#facc15"><title>2026-12-02 R=29</title></circle>
+  <circle cx="296.0" cy="236.3" r="3.5" fill="#facc15"><title>2026-12-03 R=41</title></circle>
+  <circle cx="336.0" cy="230.5" r="3.5" fill="#facc15"><title>2026-12-04 R=44</title></circle>
+  <circle cx="376.0" cy="207.2" r="3.5" fill="#facc15"><title>2026-12-05 R=56</title></circle>
+  <circle cx="416.0" cy="178.1" r="3.5" fill="#facc15"><title>2026-12-06 R=71</title></circle>
+  <circle cx="456.0" cy="181.9" r="3.5" fill="#facc15"><title>2026-12-07 R=69</title></circle>
+  <circle cx="496.0" cy="152.8" r="3.5" fill="#facc15"><title>2026-12-08 R=84</title></circle>
+  <circle cx="536.0" cy="147.0" r="3.5" fill="#facc15"><title>2026-12-09 R=87</title></circle>
+  <circle cx="576.0" cy="119.8" r="3.5" fill="#facc15"><title>2026-12-10 R=101</title></circle>
+  <circle cx="616.0" cy="123.7" r="3.5" fill="#facc15"><title>2026-12-11 R=99</title></circle>
+  <circle cx="656.0" cy="94.5" r="3.5" fill="#facc15"><title>2026-12-12 R=114</title></circle>
+  <circle cx="696.0" cy="86.7" r="3.5" fill="#facc15"><title>2026-12-13 R=118</title></circle>
+  <circle cx="736.0" cy="121.7" r="3.5" fill="#facc15"><title>2026-12-14 R=100</title></circle>
+  <circle cx="776.0" cy="125.6" r="3.5" fill="#facc15"><title>2026-12-15 R=98</title></circle>
+  <circle cx="816.0" cy="150.9" r="3.5" fill="#facc15"><title>2026-12-16 R=85</title></circle>
+  <circle cx="856.0" cy="154.7" r="3.5" fill="#facc15"><title>2026-12-17 R=83</title></circle>
+  <text x="56" y="346" fill="#a8a29e" font-family="system-ui,sans-serif" font-size="12">2026-11-27</text>
+  <text x="856" y="346" fill="#a8a29e" font-family="system-ui,sans-serif" font-size="12" text-anchor="end">2026-12-17 · max R 118 on 2026-12-13</text>
+</svg>
